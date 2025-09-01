@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DISTINCT MEDAL COLLEGE</title>
+  <link rel="stylesheet" href="sytles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+  <section class="sub-header">
+    <nav>
+      <a href="index.html"><img src="images/Logo_7.7-removebg-preview.png" alt=""></a>
+      <div class="nav-links" id="navLinks">
+        <i class="fas fa-times" onclick="hideMenu()"></i>
+
+        <ul>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="Course.html">COURSE</a></li>
+          <li><a href="Blog.html">BLOG</a></li>
+          <li><a href="Contact.html">CONTACT</a></li>
+        </ul>
+      </div>
+       <i class="fas fa-bars" onclick="showMenu()"></i>
+    </nav>
+  <!-------- Course -------->
+<section class="course-love">
+  <h1>Courses We Offer</h1>
+  <p>🎓 Why Choose Distinct Medal College? At Distinct Medal College, we don’t just offer courses—we shape futures. Each program is carefully designed to blend academic excellence with real-world relevance, empowering students to thrive in today’s competitive landscape. Whether you're pursuing a career in science, business, technology, or the arts, our dedicated faculty and vibrant learning environment ensure you gain the skills, confidence, and connections to succeed.</p>
+  
+  <div class="row">
+    <div class="course-col">
+      <h3>Junior Secondary (JSS1–JSS3)</h3>
+      <p>English, Mathematics, Basic Science, Social Studies, Computer Studies, Civic Education, Religious Studies, Home Economics, and Creative Arts.</p>
+    </div>
+    <div class="course-col">
+      <h3>Senior Secondary (SSS1–SSS3)</h3>
+      <p>Science – Physics, Chemistry, Biology, Further Math, 📚 Arts – Literature, Government, History, CRS, Civic Education. Commercial – Economics, Commerce, Accounting, Business Studies</p>
+    </div>
+    <div class="course-col">
+      <h3>Vocational Options</h3>
+      <p>Fashion Design, Catering, Electrical Installation, ICT, Welding</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="campus" id="our-campus" aria-labelledby="campus-heading">
+  <div class="container">
+    <div class="campus-intro">
+      <h2 id="campus-heading">Our Campus</h2>
+      <p class="lead">
+        Welcome to Distinct Medal College — a warm, safe, and inspiring place where young minds grow.
+        Explore our modern classrooms, creative arts spaces, sports fields, and science labs built to spark curiosity.
+      </p>
+
+      <div class="campus-cards">
+        <div class="card">
+          <h3>Modern Classrooms</h3>
+          <p>Light-filled rooms with smart boards and collaborative spaces for active learning.</p>
+        </div>
+        <div class="card">
+          <h3>Science & Tech Labs</h3>
+          <p>Fully equipped labs where theory meets hands-on experiments and coding projects.</p>
+        </div>
+        <div class="card">
+          <h3>Sports & Recreation</h3>
+          <p>Large playfields, basketball court, and activities that build healthy bodies and teamwork.</p>
+        </div>
+      </div>
+
+      <div class="campus-stats" role="list" aria-label="Campus statistics">
+        <div class="stat" role="listitem">
+          <strong>1,200+</strong>
+          <span>Students</span>
+        </div>
+        <div class="stat" role="listitem">
+          <strong>75+</strong>
+          <span>Qualified Teachers</span>
+        </div>
+        <div class="stat" role="listitem">
+          <strong>30+</strong>
+          <span>Clubs & Activities</span>
+        </div>
+      </div>
+
+      <a class="btn primary" href="/contact.html">Schedule a Visit</a>
+    </div>
+
+    <div class="campus-gallery" aria-hidden="false">
+      <!-- mosaic of images. Click to open lightbox -->
+      <div class="mosaic">
+        <img src="images/Students.png" alt="School gate and entrance" data-index="0" />
+        <img src="images/Science Lab.png" alt="Library and study area" data-index="1" />
+        <img src="images/Libary.png" alt="Science lab" data-index="2" />
+        <img src="images/graduation_resized_compressed.jpg" alt="Football field" data-index="3" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="campusLightbox" aria-hidden="true" role="dialog" aria-label="Campus images">
+    <button class="lb-close" aria-label="Close">✕</button>
+    <button class="lb-prev" aria-label="Previous image">‹</button>
+    <div class="lb-image-wrap">
+      <img src="" alt="" id="lbImg" />
+      <p id="lbCaption"></p>
+    </div>
+    <button class="lb-next" aria-label="Next image">›</button>
+  </div>
+</section>
+
+
+<!------ JavaScript for Toggle Menu --------->
+<script>
+  var navLinks = document.getElementById("navLinks");
+
+  function showMenu() {
+    navLinks.style.right = "0";
+  }
+
+  function hideMenu() {
+    navLinks.style.right = "-200px";
+  }
+</script>
+
+</script>
+<!------- Footer ------->
+<section class="footer">
+  <h4>About Us</h4>
+  <p>Distinct Medal College is dedicated to excellence in academics, discipline, and character.<br>
+We nurture students to become confident, innovative, and future-ready leaders.</p>
+<div class="icons">
+  <!-- Include Font Awesome once in your <head> -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<!-- Icons -->
+ <div class="icons"></div>
+<a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+<a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+<a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+<a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+</div>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<p>Made by Fawaz Lasisi<i class="fab fa-youtube"></i>
+</i>
+
+</section>
